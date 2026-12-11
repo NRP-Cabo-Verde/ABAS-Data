@@ -69,12 +69,9 @@ inputs:
 
 #  for data in remote xml (SDMX) files
   - class: InputSdmxMl_StructureSpecific
-    # source: SDG SOURCE XML FILE
-    # dsd: SDG SOURCE DSD
     source: https://raw.githubusercontent.com/NRP-Cabo-Verde/SDG-Data/refs/heads/develop/data/ExODS.xml
     dsd: https://raw.githubusercontent.com/NRP-Cabo-Verde/SDG-Data/refs/heads/develop/datastructure.xml
     dimension_map:
-      # REF_AREA|[COUNTRYCODE]: ''
       REF_AREA|CV: ''
     drop_dimensions:
       - FREQ
@@ -88,7 +85,6 @@ inputs:
     import_observation_attributes: false
     import_codes: true
     indicator_id_map:
-     #'SDG INDICATOR CODE': ABASCODE
      SI_COV_BENFTS: ABAS2-13-1      
      SI_COV_CHLD: ABAS2-13-1      
      SI_COV_UEMP: ABAS2-13-1      
