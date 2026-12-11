@@ -89,11 +89,11 @@ inputs:
     import_codes: true
     indicator_id_map:
      #'SDG INDICATOR CODE': ABASCODE
-     'SI_COV_BENFTS': ABAS2-13-1      
-     'SI_COV_CHLD': ABAS2-13-1      
-     'SI_COV_UEMP': ABAS2-13-1      
-     'SI_COV_MATNL': ABAS2-13-1
-     'SI_COV_DISAB': ABAS2-13-1   
+     SI_COV_BENFTS: ABAS2-13-1      
+     SI_COV_CHLD: ABAS2-13-1      
+     SI_COV_UEMP: ABAS2-13-1      
+     SI_COV_MATNL: ABAS2-13-1
+     SI_COV_DISAB: ABAS2-13-1   
 
 #  the indicator configuration files for each indicator
   - class: InputYamlMeta
